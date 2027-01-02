@@ -21,13 +21,13 @@ class Panel(ui.LayoutView):
             # ui.MediaGallery(discord.MediaGalleryItem(media="attachment://banner.png", description="A.C.E Builds Banner"),),
             ui.TextDisplay("**We, A.C.E Builds, are a Minecraft building group dedicated to bringing your ideas and dreams to life. " \
             "Our team works alongside people, businesses, and content creators to turn their concepts and ideas into carefully designed and crafted, highly detailed Minecraft creations.**" \
-            ""),
+            "\n"),
             ui.TextDisplay("_Whether you're looking to commission a build, learn more about our services, or explore our assets, we're here to help turn your idea to a build every step of the way!_"),
             ui.Separator(),
             InfoButtons()
 
         )
-        # container.accent_colour = discord.Colour.purple()
+        container.accent_colour = discord.Colour.purple()
         self.add_item(container)
 
 class InfoButtons(ui.ActionRow):
